@@ -30,6 +30,7 @@ All at https://github.com/Heijahid (live pages at https://heijahid.github.io/).
 | Calculations | [Blueprints-org/blueprints](https://github.com/Blueprints-org/blueprints) | Python civil engineering calculations (Eurocode-oriented) |
 | Calculations | [fib-international/structuralcodes](https://github.com/fib-international/structuralcodes) | Structural code calculations in Python |
 | RC sections | [robbievanleeuwen/concrete-properties](https://github.com/robbievanleeuwen/concrete-properties) | Section properties of reinforced concrete sections |
+| Drawing review | [serhanapak/pafta_araci](https://github.com/serhanapak/pafta_araci) | Structural CAD Analyzer checks geometry in structural DXF and DWG plans. Includes generated practice drawings. No BNBC compliance assessment. |
 | Geotechnics | [snakesonabrain/groundhog](https://github.com/snakesonabrain/groundhog) | Geotechnical functions in Python |
 | Web structural analysis | [madil4/awatif](https://github.com/madil4/awatif) | Browser-based structural analysis |
 | Lists | [QuantumNovice/awesome-civil-engineering](https://github.com/QuantumNovice/awesome-civil-engineering) | Curated civil engineering software list |
